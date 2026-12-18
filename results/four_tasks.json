@@ -1,0 +1,292 @@
+{
+  "REC_classification": {
+    "best_epoch": 2,
+    "epochs_run": 6,
+    "width": 192,
+    "threshold": 0.032244482503070895,
+    "pos_weight": 2.091743119266055,
+    "counts": {
+      "train": 337,
+      "validation": 30,
+      "test": 30,
+      "challenge": 164
+    },
+    "metrics": {
+      "validation_all": {
+        "n": 30,
+        "tp": 0,
+        "fn": 1,
+        "tn": 29,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.4915254237288136
+      },
+      "test_all": {
+        "n": 30,
+        "tp": 0,
+        "fn": 2,
+        "tn": 28,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.4827586206896552
+      },
+      "challenge_all": {
+        "n": 164,
+        "tp": 11,
+        "fn": 0,
+        "tn": 126,
+        "fp": 27,
+        "ng_recall": 1.0,
+        "false_alarm_rate": 0.17647058823529413,
+        "macro_f1": 0.6761026991441738
+      },
+      "challenge_real": {
+        "n": 153,
+        "tp": 0,
+        "fn": 0,
+        "tn": 126,
+        "fp": 27,
+        "ng_recall": null,
+        "false_alarm_rate": 0.17647058823529413,
+        "macro_f1": 0.45161290322580644
+      },
+      "challenge_synthetic": {
+        "n": 11,
+        "tp": 11,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "ng_recall": 1.0,
+        "false_alarm_rate": null,
+        "macro_f1": null
+      }
+    }
+  },
+  "REC_regression": {
+    "best_epoch": 9,
+    "epochs_run": 12,
+    "width": 192,
+    "threshold": null,
+    "pos_weight": null,
+    "counts": {
+      "train": 336,
+      "validation": 30,
+      "test": 30,
+      "challenge": 164
+    },
+    "metrics": {
+      "validation_all": {
+        "n": 30,
+        "mae": 153171.13987188027,
+        "rmse": 600922.7777920521,
+        "median_baseline_mae": 211896.3,
+        "tp": 0,
+        "fn": 1,
+        "tn": 29,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.4915254237288136
+      },
+      "test_all": {
+        "n": 30,
+        "mae": 217199.17098705558,
+        "rmse": 810990.8620688196,
+        "median_baseline_mae": 285040.4666666667,
+        "tp": 0,
+        "fn": 2,
+        "tn": 28,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.4827586206896552
+      },
+      "challenge_all": {
+        "n": 164,
+        "mae": 470587.62590744847,
+        "rmse": 1346971.715955176,
+        "median_baseline_mae": 357251.15853658534,
+        "tp": 0,
+        "fn": 11,
+        "tn": 153,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.48264984227129337
+      },
+      "challenge_real": {
+        "n": 153,
+        "mae": 166934.10713753162,
+        "rmse": 167886.50996602792,
+        "median_baseline_mae": 57206.14705882353,
+        "tp": 0,
+        "fn": 0,
+        "tn": 153,
+        "fp": 0,
+        "ng_recall": null,
+        "false_alarm_rate": 0.0,
+        "macro_f1": null
+      },
+      "challenge_synthetic": {
+        "n": 11,
+        "mae": 4694132.023343564,
+        "rmse": 5163139.813864834,
+        "median_baseline_mae": 4530604.5,
+        "tp": 0,
+        "fn": 11,
+        "tn": 0,
+        "fp": 0,
+        "ng_recall": 0.0,
+        "false_alarm_rate": null,
+        "macro_f1": 0.0
+      }
+    }
+  },
+  "SPK_classification": {
+    "best_epoch": 4,
+    "epochs_run": 8,
+    "width": 192,
+    "threshold": 0.0023803782954045535,
+    "pos_weight": 111.0,
+    "counts": {
+      "train": 336,
+      "validation": 29,
+      "test": 29,
+      "challenge": 165
+    },
+    "metrics": {
+      "validation_all": {
+        "n": 29,
+        "tp": 0,
+        "fn": 0,
+        "tn": 28,
+        "fp": 1,
+        "ng_recall": null,
+        "false_alarm_rate": 0.034482758620689655,
+        "macro_f1": 0.49122807017543857
+      },
+      "test_all": {
+        "n": 29,
+        "tp": 0,
+        "fn": 0,
+        "tn": 29,
+        "fp": 0,
+        "ng_recall": null,
+        "false_alarm_rate": 0.0,
+        "macro_f1": null
+      },
+      "challenge_all": {
+        "n": 165,
+        "tp": 12,
+        "fn": 0,
+        "tn": 0,
+        "fp": 153,
+        "ng_recall": 1.0,
+        "false_alarm_rate": 1.0,
+        "macro_f1": 0.06779661016949153
+      },
+      "challenge_real": {
+        "n": 153,
+        "tp": 0,
+        "fn": 0,
+        "tn": 0,
+        "fp": 153,
+        "ng_recall": null,
+        "false_alarm_rate": 1.0,
+        "macro_f1": 0.0
+      },
+      "challenge_synthetic": {
+        "n": 12,
+        "tp": 12,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "ng_recall": 1.0,
+        "false_alarm_rate": null,
+        "macro_f1": null
+      }
+    }
+  },
+  "SPK_regression": {
+    "best_epoch": 5,
+    "epochs_run": 9,
+    "width": 192,
+    "threshold": null,
+    "pos_weight": null,
+    "counts": {
+      "train": 334,
+      "validation": 29,
+      "test": 29,
+      "challenge": 165
+    },
+    "metrics": {
+      "validation_all": {
+        "n": 29,
+        "mae": 298342.47097423853,
+        "rmse": 378512.23687994166,
+        "median_baseline_mae": 1414408.948275862,
+        "tp": 0,
+        "fn": 0,
+        "tn": 29,
+        "fp": 0,
+        "ng_recall": null,
+        "false_alarm_rate": 0.0,
+        "macro_f1": null
+      },
+      "test_all": {
+        "n": 29,
+        "mae": 220653.98941851786,
+        "rmse": 277368.75555765943,
+        "median_baseline_mae": 1294294.5344827587,
+        "tp": 0,
+        "fn": 0,
+        "tn": 29,
+        "fp": 0,
+        "ng_recall": null,
+        "false_alarm_rate": 0.0,
+        "macro_f1": null
+      },
+      "challenge_all": {
+        "n": 165,
+        "mae": 8859291.245548343,
+        "rmse": 53934164.58407866,
+        "median_baseline_mae": 9207629.136363637,
+        "tp": 1,
+        "fn": 11,
+        "tn": 153,
+        "fp": 0,
+        "ng_recall": 0.08333333333333333,
+        "false_alarm_rate": 0.0,
+        "macro_f1": 0.5595729191943704
+      },
+      "challenge_real": {
+        "n": 153,
+        "mae": 775499.7480597603,
+        "rmse": 793385.8601131634,
+        "median_baseline_mae": 545606.748366013,
+        "tp": 0,
+        "fn": 0,
+        "tn": 153,
+        "fp": 0,
+        "ng_recall": null,
+        "false_alarm_rate": 0.0,
+        "macro_f1": null
+      },
+      "challenge_synthetic": {
+        "n": 12,
+        "mae": 111927632.83852778,
+        "rmse": 199973169.1369884,
+        "median_baseline_mae": 119648414.58333333,
+        "tp": 1,
+        "fn": 11,
+        "tn": 0,
+        "fp": 0,
+        "ng_recall": 0.08333333333333333,
+        "false_alarm_rate": null,
+        "macro_f1": 0.07692307692307693
+      }
+    }
+  }
+}

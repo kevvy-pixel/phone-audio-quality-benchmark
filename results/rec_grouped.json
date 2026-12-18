@@ -1,0 +1,122 @@
+{
+  "reference": {
+    "test": {
+      "tp": 0,
+      "fn": 4,
+      "tn": 184,
+      "fp": 5,
+      "ng_recall": 0.0,
+      "false_alarm_rate": 0.026455026455026454,
+      "macro_f1": 0.4880636604774536,
+      "bad_device_total": 3,
+      "bad_device_detected": 0
+    },
+    "challenge": {
+      "tp": 11,
+      "fn": 0,
+      "tn": 153,
+      "fp": 0,
+      "ng_recall": 1.0,
+      "false_alarm_rate": 0.0,
+      "macro_f1": 1.0
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "best_epoch": 7,
+        "epochs_run": 10,
+        "threshold": 0.18617089187040195,
+        "counts": {
+          "train": 302,
+          "validation": 30,
+          "test": 65,
+          "challenge": 164
+        }
+      },
+      {
+        "fold": 2,
+        "best_epoch": 5,
+        "epochs_run": 9,
+        "threshold": 0.019973607327667675,
+        "counts": {
+          "train": 303,
+          "validation": 30,
+          "test": 64,
+          "challenge": 164
+        }
+      },
+      {
+        "fold": 3,
+        "best_epoch": 5,
+        "epochs_run": 9,
+        "threshold": 0.016158071957128657,
+        "counts": {
+          "train": 303,
+          "validation": 30,
+          "test": 64,
+          "challenge": 164
+        }
+      }
+    ]
+  },
+  "source_aware": {
+    "test": {
+      "tp": 0,
+      "fn": 4,
+      "tn": 186,
+      "fp": 3,
+      "ng_recall": 0.0,
+      "false_alarm_rate": 0.015873015873015872,
+      "macro_f1": 0.49076517150395776,
+      "bad_device_total": 3,
+      "bad_device_detected": 0
+    },
+    "challenge": {
+      "tp": 11,
+      "fn": 0,
+      "tn": 0,
+      "fp": 153,
+      "ng_recall": 1.0,
+      "false_alarm_rate": 1.0,
+      "macro_f1": 0.06285714285714286
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "best_epoch": 4,
+        "epochs_run": 8,
+        "threshold": 0.214286268945765,
+        "counts": {
+          "train": 302,
+          "validation": 30,
+          "test": 65,
+          "challenge": 164
+        }
+      },
+      {
+        "fold": 2,
+        "best_epoch": 3,
+        "epochs_run": 7,
+        "threshold": 0.01869177910654065,
+        "counts": {
+          "train": 303,
+          "validation": 30,
+          "test": 64,
+          "challenge": 164
+        }
+      },
+      {
+        "fold": 3,
+        "best_epoch": 4,
+        "epochs_run": 8,
+        "threshold": 0.026908264686041797,
+        "counts": {
+          "train": 303,
+          "validation": 30,
+          "test": 64,
+          "challenge": 164
+        }
+      }
+    ]
+  }
+}

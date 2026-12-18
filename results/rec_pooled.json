@@ -1,0 +1,45 @@
+{
+  "fold": 1,
+  "best_epoch": 7,
+  "epochs_run": 12,
+  "threshold": 0.8837294972728584,
+  "counts": {
+    "train": 392,
+    "validation": 84,
+    "test": 85
+  },
+  "class_counts": {
+    "train": {
+      "1": 86,
+      "0": 306
+    },
+    "validation": {
+      "1": 18,
+      "0": 66
+    },
+    "test": {
+      "1": 19,
+      "0": 66
+    }
+  },
+  "results": {
+    "validation": {
+      "tp": 8,
+      "fn": 10,
+      "tn": 64,
+      "fp": 2,
+      "ng_recall": 0.4444444444444444,
+      "false_alarm_rate": 0.030303030303030304,
+      "macro_f1": 0.7428571428571429
+    },
+    "test": {
+      "tp": 5,
+      "fn": 14,
+      "tn": 66,
+      "fp": 0,
+      "ng_recall": 0.2631578947368421,
+      "false_alarm_rate": 0.0,
+      "macro_f1": 0.6603881278538812
+    }
+  }
+}
